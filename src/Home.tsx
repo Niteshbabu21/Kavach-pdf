@@ -234,11 +234,11 @@ function HeroVisual({ onOpen }: { onOpen: OpenTool }) {
   return (
     <div className="hero-visual-wrap relative mx-auto w-full max-w-[620px]">
       <div className="hero-window gradient-border relative">
-        <div className="relative z-[1] flex items-center gap-3 border-b border-white/[0.08] bg-white/[0.045] px-5 py-4">
+        <div className="relative z-[1] flex items-center gap-3 border-b border-white/[0.08] bg-white/[0.045] px-4 py-3 sm:px-5 sm:py-4">
           <span className="flex gap-2" aria-hidden>
-            <i className="h-3 w-3 rounded-full bg-rose-400 shadow-[0_0_16px_rgba(251,113,133,.55)]" />
-            <i className="h-3 w-3 rounded-full bg-amber-300 shadow-[0_0_16px_rgba(252,211,77,.45)]" />
-            <i className="h-3 w-3 rounded-full bg-emerald-400 shadow-[0_0_16px_rgba(52,211,153,.55)]" />
+            <i className="h-2.5 w-2.5 rounded-full sm:h-3 sm:w-3 bg-rose-400 shadow-[0_0_16px_rgba(251,113,133,.55)]" />
+            <i className="h-2.5 w-2.5 rounded-full sm:h-3 sm:w-3 bg-amber-300 shadow-[0_0_16px_rgba(252,211,77,.45)]" />
+            <i className="h-2.5 w-2.5 rounded-full sm:h-3 sm:w-3 bg-emerald-400 shadow-[0_0_16px_rgba(52,211,153,.55)]" />
           </span>
           <span className="mx-auto flex min-w-0 items-center gap-2 rounded-full border border-white/[0.08] bg-black/25 px-4 py-1.5 text-xs font-bold text-neutral-400">
             <ActionIcon name="lock" className="h-3.5 w-3.5 text-teal-300" />
@@ -249,17 +249,17 @@ function HeroVisual({ onOpen }: { onOpen: OpenTool }) {
           </span>
         </div>
 
-        <div className="relative z-[1] grid min-h-[430px] grid-cols-[128px_1fr] sm:grid-cols-[168px_1fr]">
-          <aside className="border-r border-white/[0.08] bg-black/20 p-3 sm:p-4">
-            <div className="flex items-center gap-2.5 px-1 py-1">
-              <span className="logo-tile h-9 w-9 rounded-xl">
+        <div className="relative z-[1] grid grid-cols-[60px_minmax(0,1fr)] sm:min-h-[430px] sm:grid-cols-[168px_1fr]">
+          <aside className="border-r border-white/[0.08] bg-black/20 p-2 sm:p-4">
+            <div className="flex items-center justify-center gap-2.5 py-1 sm:justify-start sm:px-1">
+              <span className="logo-tile h-8 w-8 rounded-xl sm:h-9 sm:w-9">
                 <ShieldIcon className="h-5 w-5" />
               </span>
               <span className="hidden text-sm font-extrabold tracking-tight text-white sm:block">
                 Kavach
               </span>
             </div>
-            <p className="mt-6 px-2 text-[10px] font-extrabold uppercase tracking-[0.18em] text-neutral-500">
+            <p className="mt-5 text-center text-[9px] font-extrabold uppercase tracking-[0.14em] text-neutral-500 sm:mt-6 sm:px-2 sm:text-left sm:text-[10px] sm:tracking-[0.18em]">
               Tools
             </p>
             <div className="mt-2 space-y-1.5">
@@ -269,8 +269,9 @@ function HeroVisual({ onOpen }: { onOpen: OpenTool }) {
                 return (
                   <button
                     key={id}
+                    aria-label={tool.name}
                     onClick={() => onOpen(id)}
-                    className={`flex w-full items-center gap-2.5 rounded-xl px-2.5 py-2.5 text-left text-[13px] font-bold transition hover:bg-white/[0.07] hover:text-white ${
+                    className={`flex w-full items-center justify-center gap-2.5 rounded-xl px-0 py-2 text-left text-[13px] font-bold transition hover:bg-white/[0.07] hover:text-white sm:justify-start sm:px-2.5 sm:py-2.5 ${
                       active
                         ? 'bg-emerald-400/[0.12] text-emerald-200 ring-1 ring-emerald-300/25'
                         : 'text-neutral-400'
@@ -306,54 +307,54 @@ function HeroVisual({ onOpen }: { onOpen: OpenTool }) {
             </div>
           </aside>
 
-          <div className="relative overflow-hidden p-4 sm:p-6">
-            <div className="relative flex flex-wrap items-start justify-between gap-3">
+          <div className="relative min-w-0 overflow-hidden p-3.5 sm:p-6">
+            <div className="relative flex items-start justify-between gap-2.5 sm:flex-wrap sm:gap-3">
               <div>
-                <p className="text-[11px] font-extrabold uppercase tracking-[0.18em] text-teal-300">
+                <p className="text-[10px] font-extrabold uppercase tracking-[0.14em] text-teal-300 sm:text-[11px] sm:tracking-[0.18em]">
                   AI Redaction
                 </p>
-                <h3 className="mt-1.5 text-xl font-extrabold tracking-tight text-white sm:text-2xl">
+                <h3 className="mt-1.5 text-[1.05rem] font-extrabold leading-snug tracking-tight text-white sm:text-2xl sm:leading-normal">
                   Four details found.
                 </h3>
               </div>
-              <span className="detection-chip px-3 py-1.5 text-[11px] font-extrabold">
+              <span className="detection-chip shrink-0 px-2.5 py-1.5 text-[11px] font-extrabold sm:px-3">
                 <ActionIcon name="check" className="h-3.5 w-3.5" /> Checked
               </span>
             </div>
 
-            <div className="relative mx-auto mt-6 max-w-[360px] rotate-[-1deg] rounded-[22px] border border-white/15 bg-gradient-to-b from-[#f8fafc] to-[#dbe4f0] p-5 text-slate-800 shadow-[0_30px_70px_rgba(0,0,0,.46)] transition-transform duration-500 hover:rotate-0">
+            <div className="relative mx-auto mt-5 w-full max-w-[360px] rounded-[22px] border border-white/15 bg-gradient-to-b from-[#f8fafc] to-[#dbe4f0] p-4 text-slate-800 shadow-[0_30px_70px_rgba(0,0,0,.46)] transition-transform duration-500 hover:rotate-0 sm:mt-6 sm:rotate-[-1deg] sm:p-5">
               <div className="flex items-start justify-between gap-4">
                 <div>
-                  <p className="text-[10px] font-extrabold uppercase tracking-[0.18em] text-slate-500">
+                  <p className="text-[10px] font-extrabold uppercase tracking-[0.12em] text-slate-500 sm:tracking-[0.18em]">
                     Identity document
                   </p>
-                  <p className="mt-1 text-base font-extrabold tracking-tight text-slate-900">
+                  <p className="mt-1 text-[15px] font-extrabold tracking-tight text-slate-900 sm:text-base">
                     Identity details
                   </p>
                 </div>
-                <span className="grid h-11 w-11 place-items-center rounded-2xl bg-slate-900 text-emerald-300">
+                <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-slate-900 text-emerald-300 sm:h-11 sm:w-11 sm:rounded-2xl">
                   <ShieldIcon className="h-6 w-6" />
                 </span>
               </div>
 
-              <div className="mt-5 space-y-3.5 text-[13px] font-semibold text-slate-600">
+              <div className="mt-5 space-y-3.5 text-xs font-semibold text-slate-600 sm:text-[13px]">
                 <p className="flex items-center gap-2">
-                  <span className="w-16 shrink-0">Aadhaar</span>
-                  <span className="blurred-value" aria-hidden>2345 6789</span>
-                  <span className="font-extrabold text-slate-800">0124</span>
+                  <span className="w-14 shrink-0 sm:w-16">Aadhaar</span>
+                  <span className="blurred-value max-sm:min-w-0 max-sm:flex-1 max-sm:overflow-hidden max-sm:whitespace-nowrap" aria-hidden>2345 6789</span>
+                  <span className="shrink-0 font-extrabold text-slate-800">0124</span>
                 </p>
                 <p className="flex items-center gap-2">
-                  <span className="w-16 shrink-0">PAN</span>
-                  <span className="blurred-value" aria-hidden>ABCDE1234F</span>
+                  <span className="w-14 shrink-0 sm:w-16">PAN</span>
+                  <span className="blurred-value max-sm:min-w-0 max-sm:flex-1 max-sm:overflow-hidden max-sm:whitespace-nowrap" aria-hidden>ABCDE1234F</span>
                 </p>
                 <p className="flex items-center gap-2">
-                  <span className="w-16 shrink-0">Card</span>
-                  <span className="blurred-value" aria-hidden>4111 1111 1111</span>
-                  <span className="font-extrabold text-slate-800">1111</span>
+                  <span className="w-14 shrink-0 sm:w-16">Card</span>
+                  <span className="blurred-value max-sm:min-w-0 max-sm:flex-1 max-sm:overflow-hidden max-sm:whitespace-nowrap" aria-hidden>4111 1111 1111</span>
+                  <span className="shrink-0 font-extrabold text-slate-800">1111</span>
                 </p>
                 <p className="flex items-center gap-2">
-                  <span className="w-16 shrink-0">Mobile</span>
-                  <span className="blurred-value" aria-hidden>98765 43210</span>
+                  <span className="w-14 shrink-0 sm:w-16">Mobile</span>
+                  <span className="blurred-value max-sm:min-w-0 max-sm:flex-1 max-sm:overflow-hidden max-sm:whitespace-nowrap" aria-hidden>98765 43210</span>
                 </p>
               </div>
 
@@ -364,7 +365,7 @@ function HeroVisual({ onOpen }: { onOpen: OpenTool }) {
               </div>
 
               <div className="mt-6 flex flex-wrap items-center justify-between gap-2 border-t border-slate-300/70 pt-4">
-                <span className="text-[11px] font-extrabold uppercase tracking-[0.14em] text-slate-500">
+                <span className="text-[10px] font-extrabold uppercase tracking-[0.1em] text-slate-500 sm:text-[11px] sm:tracking-[0.14em]">
                   Ready to download
                 </span>
                 <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-600 px-3 py-1.5 text-[11px] font-extrabold text-white">
@@ -373,12 +374,12 @@ function HeroVisual({ onOpen }: { onOpen: OpenTool }) {
               </div>
             </div>
 
-            <div className="relative mt-6 flex flex-wrap gap-2">
+            <div className="relative mt-5 flex flex-wrap gap-2 sm:mt-6">
               {['Aadhaar blurred', 'PAN blurred', 'Card ends 1111'].map(
                 (label) => (
                   <span
                     key={label}
-                    className="detection-chip px-3 py-1.5 text-[11px] font-extrabold"
+                    className="detection-chip px-2.5 py-1.5 text-[10px] font-extrabold sm:px-3 sm:text-[11px]"
                   >
                     <ActionIcon name="shield" className="h-3.5 w-3.5" />
                     {label}
@@ -757,22 +758,22 @@ function BentoShowcase({ onOpen }: { onOpen: OpenTool }) {
                 <div className="mt-5 space-y-4 text-sm font-semibold text-neutral-300">
                   <p className="flex items-center gap-2.5">
                     <span className="w-16 text-neutral-500">Aadhaar</span>
-                    <span className="blurred-value" aria-hidden>2345 6789</span>
+                    <span className="blurred-value max-sm:min-w-0 max-sm:flex-1 max-sm:overflow-hidden max-sm:whitespace-nowrap" aria-hidden>2345 6789</span>
                     <span className="text-white">0124</span>
                   </p>
                   <p className="flex items-center gap-2.5">
                     <span className="w-16 text-neutral-500">PAN</span>
-                    <span className="blurred-value" aria-hidden>ABCDE1234F</span>
+                    <span className="blurred-value max-sm:min-w-0 max-sm:flex-1 max-sm:overflow-hidden max-sm:whitespace-nowrap" aria-hidden>ABCDE1234F</span>
                     <span className="text-emerald-300">blurred</span>
                   </p>
                   <p className="flex items-center gap-2.5">
                     <span className="w-16 text-neutral-500">Card</span>
-                    <span className="blurred-value" aria-hidden>4111 1111 1111</span>
+                    <span className="blurred-value max-sm:min-w-0 max-sm:flex-1 max-sm:overflow-hidden max-sm:whitespace-nowrap" aria-hidden>4111 1111 1111</span>
                     <span className="text-white">1111</span>
                   </p>
                   <p className="flex items-center gap-2.5">
                     <span className="w-16 text-neutral-500">Mobile</span>
-                    <span className="blurred-value" aria-hidden>98765 43210</span>
+                    <span className="blurred-value max-sm:min-w-0 max-sm:flex-1 max-sm:overflow-hidden max-sm:whitespace-nowrap" aria-hidden>98765 43210</span>
                   </p>
                 </div>
                 <div className="mt-6 grid grid-cols-3 gap-2 text-center">

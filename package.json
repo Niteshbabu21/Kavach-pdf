@@ -14,7 +14,7 @@
     "react-dom": "^19.0.0",
     "tesseract.js": "^7.0.0"
   },
-  "description": "Kavach PDF — 52 tools for PDFs, images and documents, including AI redaction for Indian documents. Everything runs in your browser; files stay on your device.",
+  "description": "Kavach PDF \u2014 52 tools for PDFs, images and documents, including AI redaction for Indian documents. Everything runs in your browser; files stay on your device.",
   "devDependencies": {
     "@tailwindcss/vite": "^4.0.0",
     "@types/qrcode": "^1.5.6",
@@ -36,7 +36,7 @@
     "test": "node tests/detectors.test.ts && node tests/ops.test.ts && node tests/redaction-positions.test.ts && node tests/new-tools.test.ts && node tests/sample-pdf.test.ts && node tests/redaction-export.test.ts && node tests/convert-deps.test.ts"
   },
   "type": "module",
-  "version": "6.5.0",
+  "version": "6.6.0",
   "overrides": {
     "image-size": "^2.4.0"
   }

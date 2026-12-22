@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Replace with your deployed domain:
-# Sitemap: https://your-domain.example/sitemap.xml
+# Sitemap: https://kavach-pdf.vercel.app/sitemap.xml

@@ -4,7 +4,7 @@
 
 Most online PDF tools make you upload your Aadhaar card, bank statements, marksheets and contracts to their servers, then push a subscription. Kavach PDF does the work in your browser tab instead. There is no server behind it to upload to. Load the page once and it keeps working with the internet switched off; install it as an app and it works offline like a native tool.
 
-**Version 6.5.0** · Built by Nitesh Babu
+**Version 6.6.0** · Built by Nitesh Babu
 
 ## Headline feature: AI Redaction
 
@@ -70,10 +70,7 @@ The built `dist/` is a static site with hash routing, so it deploys anywhere wit
 - **GitHub Pages:** publish `dist/` (branch or Actions). `public/404.html` redirects stray paths back into the app; hash deep links work as-is.
 - **Netlify / any static host:** publish `dist/`; add an SPA fallback to `index.html` if your host needs one.
 
-Before going live on a real domain, two placeholders to replace:
-
-1. `public/sitemap.xml` and `public/robots.txt` — swap `your-domain.example` for the deployed domain.
-2. `index.html` — social scrapers need absolute `og:image` / `twitter:image` URLs; point them at `https://your-domain/og-image.png`.
+Live at **https://kavach-pdf.vercel.app** (Vercel, deployed from this repo). Sitemap, robots and social-preview URLs point at the live domain.
 
 ## Tech stack
 

@@ -1,6 +1,6 @@
 import { Suspense, lazy, useEffect, useRef, useState } from 'react';
 import { CurrentToolContext, ShieldIcon } from './components/ui';
-import { ActionIcon } from './components/icons';
+import { ActionIcon, GithubIcon, LinkedinIcon } from './components/icons';
 import { Home } from './Home';
 import { CATEGORIES, TOOL_COUNT, TOOLS, toolsInCategory } from './lib/registry';
 import { APP_VERSION } from './lib/version';
@@ -492,6 +492,74 @@ export default function App() {
                 Your files stay on your device. Kavach does not upload or
                 store them, and there is no server here to send them to.
               </p>
+
+              <div className="mt-10">
+                <h3 className="flex items-baseline gap-2 font-mono text-[11px] font-extrabold uppercase tracking-[0.16em] text-neutral-500">
+                  <span className="text-emerald-400">@</span>
+                  Contact
+                </h3>
+                <p className="mt-3 text-sm leading-relaxed text-neutral-500">
+                  Questions or feedback — reach me here:
+                </p>
+                <ul className="mt-2">
+                  <li>
+                    <a
+                      href="mailto:palutlanitesh@gmail.com"
+                      className="group flex items-center gap-3 py-2.5 text-sm font-medium text-neutral-400 transition hover:text-neutral-50"
+                    >
+                      <ActionIcon
+                        name="mail"
+                        className="h-[18px] w-[18px] shrink-0 text-neutral-500 transition group-hover:text-emerald-300"
+                      />
+                      <span className="min-w-0 break-all">
+                        palutlanitesh@gmail.com
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href="https://github.com/Niteshbabu21"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group flex items-center gap-3 py-2.5 text-sm font-medium text-neutral-400 transition hover:text-neutral-50"
+                    >
+                      <GithubIcon className="h-[18px] w-[18px] shrink-0 text-neutral-500 transition group-hover:text-emerald-300" />
+                      <span>
+                        GitHub{' '}
+                        <span className="text-neutral-500">@Niteshbabu21</span>
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href="https://github.com/Niteshbabu21/kavach-pdf/issues"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group flex items-center gap-3 py-2.5 text-sm font-medium text-neutral-400 transition hover:text-neutral-50"
+                    >
+                      <ActionIcon
+                        name="message"
+                        className="h-[18px] w-[18px] shrink-0 text-neutral-500 transition group-hover:text-emerald-300"
+                      />
+                      <span>Report a bug / feedback</span>
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href="https://www.linkedin.com/in/nitesh-palutla-86a80330b"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group flex items-center gap-3 py-2.5 text-sm font-medium text-neutral-400 transition hover:text-neutral-50"
+                    >
+                      <LinkedinIcon className="h-[18px] w-[18px] shrink-0 text-neutral-500 transition group-hover:text-emerald-300" />
+                      <span>
+                        LinkedIn{' '}
+                        <span className="text-neutral-500">Nitesh Babu</span>
+                      </span>
+                    </a>
+                  </li>
+                </ul>
+              </div>
             </div>
 
             <div className="grid grid-cols-2 gap-x-8 gap-y-10 sm:grid-cols-3 xl:grid-cols-3">

@@ -12,7 +12,7 @@
  *    cross-origin requests.
  * Bump CACHE_VERSION on every release so old caches are dropped.
  */
-const CACHE_VERSION = 'kavach-v6.6.0';
+const CACHE_VERSION = 'kavach-v6.7.0';
 const APP_SHELL = [
   './',
   './index.html',

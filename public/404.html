@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Kavach PDF</title>
+    <!-- GitHub Pages / static-host fallback: send unknown paths back to
+         the app shell. Kavach uses hash routing (#/tool/...), so deep
+         links never reach the server; this only catches stray URLs. -->
+    <script>
+      var base = location.pathname.replace(/[^/]*$/, '');
+      location.replace(base + '#/not-found');
+    </script>
+  </head>
+  <body></body>
+</html>

@@ -4,7 +4,7 @@
 
 Most online PDF tools make you upload your Aadhaar card, bank statements, marksheets and contracts to their servers, then push a subscription. Kavach PDF does the work in your browser tab instead. There is no server behind it to upload to. Load the page once and it keeps working with the internet switched off; install it as an app and it works offline like a native tool.
 
-**Version 6.7.0** · Built by Nitesh Babu
+**Version 6.5.0** · Built by Nitesh Babu
 
 ## Headline feature: AI Redaction
 

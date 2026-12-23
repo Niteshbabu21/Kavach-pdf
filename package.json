@@ -36,7 +36,7 @@
     "test": "node tests/detectors.test.ts && node tests/ops.test.ts && node tests/redaction-positions.test.ts && node tests/new-tools.test.ts && node tests/sample-pdf.test.ts && node tests/redaction-export.test.ts && node tests/convert-deps.test.ts"
   },
   "type": "module",
-  "version": "6.7.0",
+  "version": "6.8.0",
   "overrides": {
     "image-size": "^2.4.0"
   }
